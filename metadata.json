@@ -1,0 +1,5 @@
+{
+  "name": "Lumina OCR Fixer",
+  "description": "A magazine-style, AI-powered tool to correct OCR errors in scanned books and text, specifically designed for visually impaired users.",
+  "requestFramePermissions": []
+}
